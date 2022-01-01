@@ -1,2 +1,2 @@
-theme: zenbones
+theme: zenbones<br>
 wm: berry
