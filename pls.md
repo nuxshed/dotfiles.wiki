@@ -1,4 +1,4 @@
-```shell
+```
 > pls help
 usage: pls [command]
 
