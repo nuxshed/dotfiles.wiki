@@ -1,4 +1,5 @@
 - [Home](Home)
+- [Install](Install)
 - [Rices]()
   - [Desert](Desert)
   - [Forest](Forest)
