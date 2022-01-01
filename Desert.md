@@ -1,0 +1,2 @@
+theme: zenbones
+wm: berry
