@@ -1,2 +1,2 @@
-theme: gruvbox-material
+theme: gruvbox-material<br>
 wm: awesome
