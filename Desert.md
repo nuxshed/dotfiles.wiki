@@ -1,4 +1,4 @@
 theme: zenbones<br>
 wm: berry
 
-![forest.png](media/forest.png)
+![forest.png](media/desert.png)
