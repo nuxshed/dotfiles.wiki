@@ -1,4 +1,4 @@
 - [Home](Home)
-- Rices
+- [Rices]()
   - [Desert](Desert)
   - [Forest](Forest)
