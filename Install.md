@@ -1,7 +1,7 @@
 An install guide for nixos users
 
 1. get nixos unstable
-```
+```shell
 wget -O nixos.iso https://channels.nixos.org/nixos-unstable/latest-nixos-minimal-x86_64-linux.iso
 ```
 
@@ -10,7 +10,7 @@ wget -O nixos.iso https://channels.nixos.org/nixos-unstable/latest-nixos-minimal
 3. do your partitions
 
 4. install the dotfiles
-```
+```shell
 nix-shell -p git nixFlakes
 git clone https://github.com/nuxshed/dotfiles
 cd dotfiles
