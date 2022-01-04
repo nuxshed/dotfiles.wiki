@@ -1,2 +1,2 @@
-wm: herbstluftwm
+wm: herbstluftwm<br>
 colorscheme: gruvbox-material
