@@ -4,5 +4,4 @@ theme: zenbones<br>
 (wip)
 
 - wm: berry
-<br>
-![desert.png](media/desert.png)
+<br>![desert.png](media/desert.png)
