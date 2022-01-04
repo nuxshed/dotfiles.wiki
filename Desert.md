@@ -1,7 +1,3 @@
 theme: zenbones<br>
-
-- wm: herbstluftwm
-(wip)
-
-- wm: berry
+wm: berry
 <br>![desert.png](media/desert.png)
