@@ -4,5 +4,5 @@
 - [Rices]()
   - [Desert](Desert)
   - [Forest](Forest)
-  - [Re:Forest](Re:Forest)
+  - [Re:Forest](https://github.com/nuxshed/dotfiles/wiki/Re:Forest)
   - [Whiteout](Whiteout)
