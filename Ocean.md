@@ -1,3 +1,3 @@
 theme: tokyobones (edited)<br>
-wm: herbstluftwm
+wm: herbstluftwm<br>
 bar: tint2
