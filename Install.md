@@ -18,9 +18,9 @@ cd dotfiles
 # create a new host
 # don't forget to set the hostname
 mkdir hosts/<host>
-nixos-generate-config --root /mnt --dir hosts/<host>
+nixos-generate-config --root /mnt --dir /root/dotfiles/hosts/<host>
 rm -f hosts/<host>/configuration.nix
-cp hosts/ocean/default.nix hosts/<host>/default.nix
+cp hosts/earth/default.nix hosts/<host>/default.nix
 
 # make any changes you need to do
 vim hosts/$HOST/default.nix
