@@ -2,7 +2,7 @@
 - [Install](Install)
 - [pls](pls)
 - [Rices]()
-  - [Night](Night)
+  - [Arctic](Arctic)
   - [Desert](Desert)
   - [Forest](Forest)
   - [Ocean](Ocean)
