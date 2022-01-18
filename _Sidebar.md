@@ -1,5 +1,4 @@
 - [Home](Home)
-- [Install](Install)
 - [pls](pls)
 - [Rices]()
   - [Arctic](Arctic)
