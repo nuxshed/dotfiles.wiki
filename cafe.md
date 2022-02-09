@@ -1,0 +1,2 @@
+wm: herbstluftwm
+theme: cafe
