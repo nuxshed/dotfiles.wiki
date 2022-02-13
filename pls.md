@@ -1,3 +1,8 @@
+`pls` is a wrapper for nix flake commands to help manage my dotfiles.
+
+inspired by [hlissner's hey](https://github.com/hlissner/dotfiles)
+
+
 ```
 > pls help
 usage: pls [command]
