@@ -1,4 +1,4 @@
-wm: awesome
+wm: awesome<br>
 theme: cafe
 (WIP)
 
