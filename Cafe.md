@@ -6,7 +6,7 @@ theme: cafe
 
 <br>
 
-(old)
+(old)<br>
 wm: herbstluftwm<br>
 theme: cafe
 
