@@ -2,7 +2,4 @@
 - [pls](pls)
 - [Rices]()
   - [Cafe](Cafe)
-  - [Desert](Desert)
-  - [Forest](Forest)
-  - [Kurai](Kurai)
-  - [Ocean](Ocean)
+  - [Material](Material)
