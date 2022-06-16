@@ -1,4 +1,4 @@
 # Rices
 
 - [Cafe](Cafe)
-- [Material]](Material)
+- [Material](Material)
