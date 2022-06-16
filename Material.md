@@ -1,0 +1,2 @@
+wm: awesome
+theme: material
