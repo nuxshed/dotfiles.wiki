@@ -1,5 +1,5 @@
 - [Home](Home)
 - [pls](pls)
-- [Rices]()
+- [Rices](Rices)
   - [Cafe](Cafe)
   - [Material](Material)
