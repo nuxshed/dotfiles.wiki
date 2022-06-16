@@ -1,3 +1,3 @@
 |   |   |
 |---|---|
-| ![](./media/cafe2-cropped.png) | ![](./media/material.png) |
+| ![](./media/cafe2.png) | ![](./media/material.png) |
