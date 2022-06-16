@@ -1,2 +1,2 @@
-wm: awesome
+wm: awesome<br>
 theme: material
