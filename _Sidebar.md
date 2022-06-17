@@ -4,3 +4,7 @@
   - [Cafe](Cafe)
   - [Material](Material)
   - [Kurai](Kurai)
+- [Gooey](Gooey)
+  - [Screenshot](Screenshot)
+  - [Exit](Exit)
+  - [Prompts](Prompts)
