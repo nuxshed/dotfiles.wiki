@@ -10,7 +10,7 @@ Welcome to the dotfiles wiki!
     <td><a href="Material"><img src="media/material.png" ></a></td>
   </tr>
   </tr>
-    <td><a href="Kurai"><img src="media/kurai.png" ></a></td>
     <td><a href="Hydrangea"><img src="media/hydrangea.png" ></a></td>
+    <td><a href="Kurai"><img src="media/kurai.png" ></a></td>
   </tr>
  </table>
