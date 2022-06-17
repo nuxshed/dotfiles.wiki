@@ -1,0 +1,1 @@
+https://github.com/nuxshed/dotfiles/blob/main/config/awesome/ui/gooey.lua
