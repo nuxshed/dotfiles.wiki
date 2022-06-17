@@ -3,3 +3,4 @@
 - [Rices](Rices)
   - [Cafe](Cafe)
   - [Material](Material)
+  - [Kurai](Kurai)
