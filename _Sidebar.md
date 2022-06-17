@@ -7,4 +7,3 @@
 - [Gooey](Gooey)
   - [Screenshot](Screenshot)
   - [Exit](Exit)
-  - [Prompts](Prompts)
