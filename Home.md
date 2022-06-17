@@ -6,7 +6,7 @@ Welcome to the dotfiles wiki!
      <td></td>
   </tr>
   <tr>
-    <td><img src="media/cafe2-1.png" </td>
-    <td><img src="media/material.png" ></td>
+    <td><a href="Cafe"><img src="media/cafe2-1.png" ></a></td>
+    <td><a href="Material"><img src="media/material.png" ></a></td>
   </tr>
  </table>
