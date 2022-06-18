@@ -1,4 +1,4 @@
 wm: awesome<br>
-theme: material
+theme: base16-material
 
 ![material.png](./media/material.png)
