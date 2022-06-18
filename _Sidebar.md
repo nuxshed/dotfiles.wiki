@@ -1,7 +1,7 @@
 - [Home](Home)
 - [Rices](Rices)
   - [Cafe](Cafe)
-  - [Material](Material)
+  - [Edgy](Edgy)
   - [Hydrangea](Hydrangea)
   - [Kurai](Kurai)
 - [Gooey](Gooey)
