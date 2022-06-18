@@ -1,4 +1,4 @@
 - [Cafe](Cafe)
-- [Material](Material)
+- [Edgy](Edgy)
 - [Hydrangea](Hydrangea)
 - [Kurai](Kurai)
