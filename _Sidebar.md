@@ -5,4 +5,5 @@
   - [Hydrangea](Hydrangea)
   - [Kurai](Kurai)
 - [Gooey](Gooey)
+- [Emacs](Emacs)
 - [pls](pls)
