@@ -2,7 +2,7 @@
 - [Rices](Rices)
   - [Cafe](Cafe)
   - [Boxy](Boxy)
-  - [Hydrangea (old)](Hydrangea)
+  - [Hydrangea](Hydrangea)
   - [Kurai](Kurai)
 - [Gooey](Gooey)
 - [Emacs](Emacs)
